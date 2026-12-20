@@ -3,6 +3,8 @@ addons = ["ublock-origin", "bitwarden-password-manager"]
 
 [base.preferences]
 "browser.safebrowsing.downloads.remote.enabled" = false
+"browser.urlbar.suggest.topsites" = false
+"browser.urlbar.suggest.trending" = false
 "browser.theme.toolbar-theme" = 0
 "devtools.chrome.enabled" = true
 "findbar.highlightAll" = true

@@ -1,0 +1,13 @@
+[base.preferences]
+"a" = 1
+"b" = 1
+
+[profiles.parent.preferences]
+"b" = 2
+"c" = 2
+
+[profiles.child]
+extends = "parent"
+
+[profiles.child.preferences]
+"c" = 3

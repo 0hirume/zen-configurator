@@ -1,0 +1,6 @@
+{
+  "a.b": true,
+  "c\"d": "quote \" and \\ slash",
+  "e": 0.5,
+  "f": 7
+}

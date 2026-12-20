@@ -1,0 +1,13 @@
+{
+  "spaces": [
+    {
+      "theme": {
+        "type": "gradient",
+        "opacity": 0.5,
+        "texture": 0,
+        "gradientColors": [{ "c": [1, 2, 3], "algorithm": "floating" }]
+      }
+    },
+    { "theme": { "opacity": 0.1 } }
+  ]
+}

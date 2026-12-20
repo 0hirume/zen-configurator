@@ -1,0 +1,15 @@
+[base]
+addons = ["ublock-origin", { id = "x@y", url = "https://example.test/x.xpi" }]
+
+[base.toolbar]
+current_version = 28
+
+[base.toolbar.placements]
+nav-bar = ["a"]
+TabsToolbar = ["tabs"]
+
+[profiles.main]
+addons = ["ublock-origin", "other"]
+
+[profiles.main.toolbar.placements]
+nav-bar = ["b"]

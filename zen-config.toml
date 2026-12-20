@@ -1,37 +1,38 @@
+[base]
+addons = ["ublock-origin", "bitwarden-password-manager"]
+
 [base.preferences]
-"browser.contentblocking.category" = "standard"
-"browser.launcherProcess.enabled" = true
-"browser.preferences.experimental.hidden" = true
+"browser.safebrowsing.downloads.remote.enabled" = false
 "browser.theme.toolbar-theme" = 0
-"dom.forms.autocomplete.formautofill" = true
-"extensions.activeThemeID" = "default-theme@mozilla.org"
-"extensions.formautofill.creditCards.enabled" = false
-"extensions.pictureinpicture.enable_picture_in_picture_overrides" = true
+"devtools.chrome.enabled" = true
 "findbar.highlightAll" = true
+"identity.fxaccounts.enabled" = false
 "network.dns.disablePrefetch" = true
 "network.http.speculative-parallel-limit" = 0
+"network.prefetch-next" = false
+"network.trr.mode" = 2
 "privacy.clearOnShutdown_v2.formdata" = true
 "privacy.clearSiteData.browsingHistoryAndDownloads" = true
 "privacy.clearSiteData.formdata" = true
 "privacy.clearSiteData.siteSettings" = true
+"privacy.donottrackheader.enabled" = true
 "privacy.sanitize.timeSpan" = 0
 "privacy.userContext.enabled" = false
-"security.webauthn.show_ms_settings_link" = true
-"services.sync.declinedEngines" = ""
 "sidebar.visibility" = "hide-on-close"
+"toolkit.legacyUserProfileCustomizations.stylesheets" = true
+"zen.glance.activation-modifiers" = "alt"
+"zen.integrations.enabled" = false
 "zen.tabs.show-newtab-vertical" = false
-"zen.view.compact.enable-at-startup" = false
+"zen.updates.show-update-notification" = false
 "zen.view.show-newtab-button-top" = false
 "zen.view.use-single-toolbar" = false
+"zen.welcome-screen.seen" = true
+"zen.widget.linux.transparency" = true
 "zen.workspaces.continue-where-left-off" = true
 "zen.workspaces.hide-default-container-indicator" = false
 
-[[base.addons]]
-id = "uBlock0@raymondhill.net"
-install_url = "https://addons.mozilla.org/firefox/downloads/latest/ublock-origin/latest.xpi"
-
 [base.toolbar]
-current_version = 26
+current_version = 28
 
 [base.toolbar.placements]
 PersonalToolbar = ["import-button", "personal-bookmarks"]
@@ -44,9 +45,10 @@ nav-bar = [
   "urlbar-container",
   "unified-extensions-button",
   "ublock0_raymondhill_net-browser-action",
+  "_446900e4-71c2-419f-a6a7-df9c091e268b_-browser-action",
 ]
 toolbar-menubar = ["menubar-items"]
-unified-extensions-area = ["_a6c4a591-f1b2-4f03-b3ff-767e5bedf4e7_-browser-action"]
+unified-extensions-area = []
 vertical-tabs = []
 widget-overflow-fixed-list = []
 zen-sidebar-foot-buttons = ["downloads-button", "zen-workspaces-button", "zen-create-new-button"]
@@ -69,10 +71,6 @@ type = "explicit-black-white"
 [profiles.main.theme.gradient_colors.position]
 x = 180
 y = 180
-
-[[profiles.other.addons]]
-id = "{a6c4a591-f1b2-4f03-b3ff-767e5bedf4e7}"
-install_url = "https://addons.mozilla.org/firefox/downloads/latest/user-agent-string-switcher/latest.xpi"
 
 [profiles.pink.theme]
 type = "gradient"

@@ -1,4 +1,5 @@
 [workspace]
+features_always_increment_minor = true
 git_only = true
 git_release_enable = false
 release_always = false
